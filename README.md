@@ -2,7 +2,7 @@
 
 Un sitio web estático y responsive desarrollado como examen parcial para la universidad, simulando la plataforma oficial de un festival de música con su grilla de artistas, información de locación y venta de entradas.
 
-## 🎓 Contexto Académico
+##  Contexto Académico
 
 - **Institución:** Universidad Nacional de Hurlingham (UNAHUR)
 - **Materia:** Taller de lenguajes de marcado y tecnologías web
